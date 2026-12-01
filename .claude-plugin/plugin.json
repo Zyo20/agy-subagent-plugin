@@ -1,0 +1,9 @@
+{
+  "name": "agy-subagent",
+  "version": "1.0.0",
+  "description": "Delegate self-contained coding, debugging, and research tasks to the unmodified Google Antigravity CLI (agy -p) as a ToS-compliant subagent tool.",
+  "author": {
+    "name": "Zyo20"
+  },
+  "license": "MIT"
+}

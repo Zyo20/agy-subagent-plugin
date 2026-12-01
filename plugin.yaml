@@ -1,0 +1,24 @@
+name: agy-subagent
+version: 1.0.0
+description: >-
+  Delegate self-contained coding, debugging, and research tasks to the unmodified
+  Google Antigravity CLI (agy -p) as a ToS-compliant subagent tool for Hermes Agent
+  and Claude Code.
+author: Zyo20
+requires_hermes: ">=0.21.0"
+provides_tools:
+  - agy_run
+  - agy_models
+provides_hooks: []
+provides_middleware: []
+requires_env: []
+config_schema:
+  default_model:
+    type: str
+    description: Optional default Antigravity model ID (from `agy models`) when the caller omits `model`.
+  default_mode:
+    type: str
+    description: Default Antigravity execution mode (`plan`, `accept-edits`, or `auto`). Defaults to `plan`.
+  default_timeout:
+    type: int
+    description: Default headless timeout in seconds (5-1800). Defaults to 300.
